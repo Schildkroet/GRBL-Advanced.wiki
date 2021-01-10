@@ -19,3 +19,17 @@ For Mode 3, you have to save tool length offset in tool table in memory
 # Set up TLS (Tool Length Sensor)
 
 # Set up Tool Table
+You can store up to **20 tools** in the tool table (Nr. 0-19).
+
+## Save New Tool
+To save a new tool, send following command: `$Tx=[0.0:0.0:0.0:0.0]` where x is your tool number (0-19) 
+
+For a tool, you have to provide 4 values in following order separated by [:] : X offset, Y offset, Z offset, reserved
+
+If you provide less than 4 values, the remaining will be filled with 0.
+
+## Check Tool
+Send `$Tx` (x = tool number)
+
+## Delete Tool Table
+Delete all tools: `$RST=T`
