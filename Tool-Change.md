@@ -12,6 +12,8 @@ For Mode 2, you have to set up a TLS.
 
 For Mode 3, you have to save tool length offset in tool table in memory
 
+Use [Candle 2](https://github.com/Schildkroet/Candle2) as control interface for best user experience.
+
 ### After a manual tool change, send `$T` to confirm the tool change.
 
 ***
