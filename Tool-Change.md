@@ -19,6 +19,9 @@ Use [Candle 2](https://github.com/Schildkroet/Candle2) as control interface for 
 ***
 
 # Set up TLS (Tool Length Sensor)
+1. Home your machine
+1. Move your machine to the middle of the TLS and about 5-10cm above.
+1. Send `$P` to save TLS position
 
 # Set up Tool Table
 You can store up to **20 tools** in the tool table (Nr. 0-19).
