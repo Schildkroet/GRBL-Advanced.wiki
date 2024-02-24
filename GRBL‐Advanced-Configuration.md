@@ -6,7 +6,7 @@ GRBL-Advanced provides additional setting commands:
 | $0=0          | [N/A]            |
 | $7=63         | [System Report Mask, mask](-)  |
 | $14=0         | [Tool change mode, int](-)  |
-| $15=0         | [Encoder Pulses per Rev, int](-)  |
+| $15=360       | [Encoder Pulses per Rev, int](-)  |
 | $33=0         | [Lathe mode, boolean](-)           |
 | $34=1         | [Force buffer sync during memory write, boolean](-)           |
 | $35=0         | [Enable M7 Mist Coolant, boolean](-)           |
