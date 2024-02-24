@@ -15,3 +15,5 @@ GRBL-Advanced provides additional commands:
 #### `$RST=T` - Reset all tool tables saved in EEPROM
 
 #### `$RST=C` - Reset coord system G54-G59
+
+#### `$RST=N` - Reset all startup lines
