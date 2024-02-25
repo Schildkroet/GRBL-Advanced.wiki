@@ -12,6 +12,8 @@ GRBL-Advanced provides additional setting commands:
 | $35=0         | [Enable M7 Mist Coolant, boolean](-)           |
 | $36=0         | [Force hard limit check, boolean](-)           |
 | $37=0         | [Backlash Compensation, boolean](-)           |
+| $38=0         | [Multi Axis, boolean](-)           |
+| $39=0         | [Homing init lock, boolean](-)           |
 | $140=0.0      | [X Backlash, mm](-)           |
 | $141=0.0      | [Y Backlash, mm](-)           |
 | $142=0.0      | [Z Backlash, mm](-)           |
