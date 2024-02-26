@@ -3,7 +3,7 @@ Most Parameters for Configuration are identical to [Vanilla GRBL 1.1](https://gi
 GRBL-Advanced provides additional setting commands:
 | Settings and sample values | Description |
 | --- | --- |
-| $0=0          | [N/A]            |
+| $0=0          | [User Input Invert Mask, mask]            |
 | $7=63         | [System Report Mask, mask](-)  |
 | $14=0         | [Tool change mode, int](-)  |
 | $15=360       | [Encoder Pulses per Rev, int](-)  |
