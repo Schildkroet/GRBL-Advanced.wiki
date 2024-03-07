@@ -14,6 +14,9 @@ GRBL-Advanced provides additional setting commands:
 | $37=0         | [Backlash Compensation, boolean](-)           |
 | $38=0         | [Multi Axis, boolean](-)           |
 | $39=0         | [Homing init lock, boolean](-)           |
+| $40=0         | [Homing Force Set Origin, boolean](-)           |
+| $41=0         | [Force initialization alarm, boolean](-)           |
+| $42=0         | [Check limits at init, boolean](-)           |
 | $140=0.0      | [X Backlash, mm](-)           |
 | $141=0.0      | [Y Backlash, mm](-)           |
 | $142=0.0      | [Z Backlash, mm](-)           |
